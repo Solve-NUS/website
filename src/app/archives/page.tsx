@@ -10,11 +10,42 @@ const Archive: React.FC = () => {
             We are in the process of preparing solutions and uploading our old
             puzzle sets here. Stay tuned for more!
           </p>
-          <h2>AY24/25 Sem 2</h2>
+          <h2>AY26/27 Sem 1</h2>
           <ul>
             <li>
               <Link href="/archives/W5 Puzzles (Music).pdf">
                 Week 5: Music
+              </Link>
+              {", "}
+              <Link href="https://www.callingit.in/1/#KBLrW70C0qajq4cR-YW9nWKFZrQY5riW8IXssfQY5XoRv5FGs-VGhlIFJlY2l0YWwgKEEgTXVzaWNhbCBKb3VybmV5KQ==-">
+                Meta Answer Checker
+              </Link>
+            </li>
+            <li>
+              <Link href="/archives/W9 Puzzles (Internet).pdf">
+                Week 9: Internet
+              </Link>
+              {", "}
+              <Link href="https://www.callingit.in/1/#hr7gksCZJpPaXjti-qOY6rFDFfLEOsNQAhr5r/lB0CXdFj9N9-SGFja2VkIE9mZiAoNDA0OiBBbnN3ZXIgTm90IEZvdW5kKQ==-">
+                Meta Answer Checker
+              </Link>
+            </li>
+            <li>
+              <Link href="/archives/W11 Puzzles (Halloween).pdf">
+                Week 11: Halloween
+              </Link>
+              {", "}
+              <Link href="https://www.callingit.in/1/#6QwXThAaj3lhT8Xp-nzBLXVM2IGNsOSBhKZ8pE1cgLkdC8IjN-VHJpY2t5IFRyZWF0cyAoQWxsIEhhbGxvd3MnIEV2ZSk=-">
+                Meta Answer Checker
+              </Link>
+            </li>
+            <li>
+              <Link href="/archives/W12 Puzzles (Geography).pdf">
+                Week 12: Geography
+              </Link>
+              {", "}
+              <Link href="https://www.callingit.in/1/#dpiMFW4eFN/oEKnS-2LGYuuUOSseXShlNscpiLABLAD5nG6w8-RnJlZSBGbG93IChBbGwgT3ZlciB0aGUgTWFwKQ==-">
+                Meta Answer Checker
               </Link>
             </li>
           </ul>
