@@ -11,7 +11,7 @@ const Contact: React.FC = () => {
           <p>To keep up with our activities, join us on:</p>
           <ul>
             <li>
-              <a href="https://tinyurl.com/ovalsunset">Telegram</a>
+              <a href="https://t.me/+zDQuHV11TFI1MjY1">Telegram</a>
             </li>
             <li>
               <a href="https://www.instagram.com/solveatnus/">Instagram</a>
@@ -20,7 +20,7 @@ const Contact: React.FC = () => {
               <a href="https://discord.gg/6Jez2WAq5f">Discord</a>
             </li>
             <li>
-              <a href="https://nus.campuslabs.com/engage/organization/solve-at-nus">
+              <a href="https://nusync.nus.edu.sg/feeds?type=club&type_id=35676&tab=about">
                 NUSync
               </a>
             </li>

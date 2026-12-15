@@ -47,7 +47,7 @@ const About: React.FC = () => {
           </p>
           <hr></hr>
           <h2>I&apos;m interested! When do you hold sessions?</h2>
-          <p>We hold sessions every Friday, 7–9pm, at NUS FASS&apos; AS6-0209.</p>
+          <p>We hold sessions every Thursday (and on selected Mondays!), 7–9pm, at NUS Yusof Ishak House MPRs.</p>
           <hr></hr>
           <h2>
             Aw, I can&apos;t make it then. How can I keep up with your activities
@@ -55,14 +55,14 @@ const About: React.FC = () => {
           </h2>
           <p>
             You can{" "}
-            <a href="https://tinyurl.com/ovalsunset">join our Telegram group</a>
+            <a href="https://t.me/+zDQuHV11TFI1MjY1">join our Telegram group</a>
             ,{" "}
             <a href="https://www.instagram.com/solveatnus/">
               follow our Instagram
             </a>
             , join our <a href="https://discord.gg/6Jez2WAq5f">Discord</a>, and
             (if you&apos;re an NUS student){" "}
-            <a href="https://nus.campuslabs.com/engage/organization/solve-at-nus">
+            <a href="https://nusync.nus.edu.sg/feeds?type=club&type_id=35676&tab=about">
               join us as an official member on NUSync
             </a>
             .

@@ -16,7 +16,7 @@ const Home: React.FC = () => {
         <h1>Solve@NUS</h1>
         <p>The puzzle club of the National University of Singapore.</p>
         <div className="social-media-icons">
-          <Link href="https://tinyurl.com/ovalsunset">
+          <Link href="https://t.me/+zDQuHV11TFI1MjY1">
             <FontAwesomeIcon
               icon={faTelegram}
               className="fa-2x text-gray-400 hover:text-gray-600 transition ease-in-out duration-300"
@@ -44,7 +44,7 @@ const Home: React.FC = () => {
             />
           </Link>
 
-          <Link href="https://nus.campuslabs.com/engage/organization/solve-at-nus">
+          <Link href="https://nusync.nus.edu.sg/feeds?type=club&type_id=35676&tab=about">
             <FontAwesomeIcon
               icon={faSchool}
               className="fa-2x text-gray-400 hover:text-gray-600 transition ease-in-out duration-300"
@@ -76,14 +76,14 @@ const Home: React.FC = () => {
           <p>
             Head to our <a href="/about">About page</a> to learn more about our
             club! Alternatively, if you&apos;re already hooked, you can{" "}
-            <a href="https://tinyurl.com/ovalsunset">join our Telegram group</a>
+            <a href="https://t.me/+zDQuHV11TFI1MjY1">join our Telegram group</a>
             ,{" "}
             <a href="https://www.instagram.com/solveatnus/">
               follow our Instagram
             </a>
             , join our <a href="https://discord.gg/6Jez2WAq5f">Discord</a>, and
             (if you&apos;re an NUS student){" "}
-            <a href="https://nus.campuslabs.com/engage/organization/solve-at-nus">
+            <a href="https://nusync.nus.edu.sg/feeds?type=club&type_id=35676&tab=about">
               join us as an official member on NUSync
             </a>
             . We look forward to seeing you at sessions!
